@@ -1,0 +1,9 @@
+{
+  "name": "nghe-hoc-thuat",
+  "version": "1.0.0",
+  "description": "Bộ 19 skill tiếng Việt cho sinh viên, học viên cao học, nghiên cứu sinh, giảng viên: chọn đề tài, tổng quan tài liệu, đề cương, bảng hỏi, thống kê và Cronbach alpha, viết phương pháp và kết quả, danh mục tài liệu, chọn tạp chí, trả lời phản biện, bảo vệ, hướng dẫn sinh viên, giữ liêm chính học thuật.",
+  "author": {
+    "name": "Phương Builder"
+  },
+  "license": "MIT"
+}

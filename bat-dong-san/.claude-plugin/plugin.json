@@ -1,0 +1,9 @@
+{
+  "name": "nghe-bat-dong-san",
+  "version": "1.0.0",
+  "description": "Bộ 19 skill tiếng Việt cho môi giới, sàn giao dịch, sales dự án và chủ nhà cho thuê: nhận nguồn hàng, kiểm tra pháp lý, định giá so sánh, tin đăng trung thực, tư vấn khách, phương án vay mua nhà, dẫn xem, đàm phán đặt cọc, vận hành cho thuê, sales dự án, nội dung, báo cáo, xử lý tranh chấp.",
+  "author": {
+    "name": "Phương Builder"
+  },
+  "license": "MIT"
+}

@@ -1,0 +1,9 @@
+{
+  "name": "nghe-giao-duc",
+  "version": "1.0.0",
+  "description": "Bộ 20 skill tiếng Việt cho nghề Giáo dục - Đào tạo (giáo viên phổ thông, giảng viên, trung tâm, khóa học online, trainer doanh nghiệp): kế hoạch bài dạy, phiếu học tập phân hóa, trò chơi khởi động, ma trận đề, trắc nghiệm, rubric, nhận xét, phụ huynh, thiết kế khóa học, video bài giảng, slide, dự án, khảo sát, trang bán khóa trung thực, chăm sóc học viên, đào tạo nội bộ, đo hiệu quả.",
+  "author": {
+    "name": "Phương Builder"
+  },
+  "license": "MIT"
+}

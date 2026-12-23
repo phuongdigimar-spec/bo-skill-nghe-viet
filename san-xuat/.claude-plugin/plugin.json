@@ -1,0 +1,9 @@
+{
+  "name": "nghe-san-xuat",
+  "version": "1.0.0",
+  "description": "Bộ 20 skill tiếng Việt cho nhà máy và xưởng sản xuất (quản đốc, kỹ sư, QA/QC, kế hoạch, bảo trì, an toàn): kế hoạch sản xuất, cân bằng chuyền, báo cáo ca, OEE, Pareto lỗi, 8D, SOP, IQC, SPC, bảo trì phòng ngừa, sự cố máy, 5S/Kaizen, an toàn lao động, ma trận kỹ năng, khiếu nại khách hàng.",
+  "author": {
+    "name": "Phương Builder"
+  },
+  "license": "MIT"
+}

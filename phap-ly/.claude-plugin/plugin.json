@@ -1,0 +1,9 @@
+{
+  "name": "nghe-phap-ly",
+  "version": "1.0.0",
+  "description": "Bộ 18 skill tiếng Việt cho pháp chế doanh nghiệp, văn phòng luật và chủ doanh nghiệp cần rà hợp đồng: tiếp nhận vụ việc, rà soát và soạn hợp đồng, điều khoản rủi ro, so sánh phiên bản, lịch thời hạn, kiểm tra hiệu lực văn bản, ghi nhớ tư vấn, đòi nợ, hồ sơ tranh chấp, quản trị doanh nghiệp, tuân thủ, báo cáo pháp chế.",
+  "author": {
+    "name": "Phương Builder"
+  },
+  "license": "MIT"
+}

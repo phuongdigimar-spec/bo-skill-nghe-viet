@@ -1,0 +1,9 @@
+{
+  "name": "nghe-du-lich-khach-san",
+  "version": "1.0.0",
+  "description": "Bộ 18 skill tiếng Việt cho du lịch và lưu trú (công ty lữ hành, hướng dẫn viên, khách sạn, homestay, resort): lịch trình, báo giá tour theo đầu khách, tư vấn chốt tour, điều hành, hướng dẫn viên, cam kết dịch vụ và an toàn đoàn, xử lý sự cố, lễ tân, buồng phòng, công suất phòng ADR RevPAR, OTA, review, khiếu nại hoàn tiền, quảng bá, báo cáo.",
+  "author": {
+    "name": "Phương Builder"
+  },
+  "license": "MIT"
+}

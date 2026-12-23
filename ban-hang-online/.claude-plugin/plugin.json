@@ -1,0 +1,9 @@
+{
+  "name": "nghe-ban-hang-online",
+  "version": "1.0.0",
+  "description": "Bộ 18 skill tiếng Việt cho người bán hàng online (Shopee, TikTok Shop, Lazada, Facebook, Zalo, website): nghiên cứu đối thủ, tính giá có lãi, viết listing, soát quảng cáo, khuyến mãi, nội dung, video, livestream, chốt đơn, CSKH, đổi trả, báo cáo, tồn kho.",
+  "author": {
+    "name": "Phương Builder"
+  },
+  "license": "MIT"
+}

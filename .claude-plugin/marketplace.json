@@ -1,0 +1,106 @@
+{
+  "name": "bo-skill-nghe-viet",
+  "owner": {
+    "name": "Phương Builder"
+  },
+  "metadata": {
+    "description": "362 skill tiếng Việt cho Claude, chia theo 19 nghề"
+  },
+  "plugins": [
+    {
+      "name": "nghe-ban-hang-online",
+      "source": "./ban-hang-online",
+      "description": "Bộ 18 skill tiếng Việt cho người bán hàng online (Shopee, TikTok Shop, Lazada, Facebook, Zalo, website): nghiên cứu đối thủ, tính giá có lãi, viết listing, soát quảng cáo, khuyến mãi, nội dung, video, livestream, chốt đơn, CSKH, đổi trả, báo cáo, tồn kho."
+    },
+    {
+      "name": "nghe-bao-chi-truyen-thong",
+      "source": "./bao-chi-truyen-thong",
+      "description": "Bộ 20 skill tiếng Việt cho phóng viên, biên tập viên, người làm PR và truyền thông doanh nghiệp: kiểm chứng thông tin, đạo đức nghề báo, bảo vệ nguồn tin, lên đề tài, phỏng vấn, viết và biên tập tin bài, đính chính, thông cáo báo chí, quan hệ báo chí, press kit, chuẩn bị phát ngôn, họp báo, truyền thông nội bộ, xử lý khủng hoảng, kế hoạch truyền thông, theo dõi điểm báo và báo cáo hiệu quả."
+    },
+    {
+      "name": "nghe-bao-hiem",
+      "source": "./bao-hiem",
+      "description": "Bộ 18 skill tiếng Việt cho tư vấn viên, đại lý bảo hiểm nhân thọ và phi nhân thọ, trưởng nhóm kinh doanh, hỗ trợ bồi thường: phân tích nhu cầu bảo vệ, giải thích điều khoản loại trừ, so sánh phương án, đề xuất, kê khai sức khỏe, khai thác phi nhân thọ, bồi thường, khiếu nại, chăm sóc hợp đồng, nội dung, huấn luyện, báo cáo nhóm, tuân thủ tư vấn."
+    },
+    {
+      "name": "nghe-bat-dong-san",
+      "source": "./bat-dong-san",
+      "description": "Bộ 19 skill tiếng Việt cho môi giới, sàn giao dịch, sales dự án và chủ nhà cho thuê: nhận nguồn hàng, kiểm tra pháp lý, định giá so sánh, tin đăng trung thực, tư vấn khách, phương án vay mua nhà, dẫn xem, đàm phán đặt cọc, vận hành cho thuê, sales dự án, nội dung, báo cáo, xử lý tranh chấp."
+    },
+    {
+      "name": "nghe-cong-nghe-thong-tin",
+      "source": "./cong-nghe-thong-tin",
+      "description": "Bộ 19 skill tiếng Việt cho BA, PM, dev, tester, DevOps, IT helpdesk ở công ty phần mềm, outsourcing và phòng IT doanh nghiệp: lấy yêu cầu, user story, đặc tả, báo giá, ước lượng sprint, báo cáo tiến độ, quản lý thay đổi, review code, bảo mật mã nguồn, tài liệu, kiểm thử, báo lỗi, quét log, xử lý sự cố, triển khai, helpdesk."
+    },
+    {
+      "name": "nghe-du-lich-khach-san",
+      "source": "./du-lich-khach-san",
+      "description": "Bộ 18 skill tiếng Việt cho du lịch và lưu trú (công ty lữ hành, hướng dẫn viên, khách sạn, homestay, resort): lịch trình, báo giá tour theo đầu khách, tư vấn chốt tour, điều hành, hướng dẫn viên, cam kết dịch vụ và an toàn đoàn, xử lý sự cố, lễ tân, buồng phòng, công suất phòng ADR RevPAR, OTA, review, khiếu nại hoàn tiền, quảng bá, báo cáo."
+    },
+    {
+      "name": "nghe-giao-duc",
+      "source": "./giao-duc",
+      "description": "Bộ 20 skill tiếng Việt cho nghề Giáo dục - Đào tạo (giáo viên phổ thông, giảng viên, trung tâm, khóa học online, trainer doanh nghiệp): kế hoạch bài dạy, phiếu học tập phân hóa, trò chơi khởi động, ma trận đề, trắc nghiệm, rubric, nhận xét, phụ huynh, thiết kế khóa học, video bài giảng, slide, dự án, khảo sát, trang bán khóa trung thực, chăm sóc học viên, đào tạo nội bộ, đo hiệu quả."
+    },
+    {
+      "name": "nghe-hanh-chinh-van-phong",
+      "source": "./hanh-chinh-van-phong",
+      "description": "Bộ 19 skill tiếng Việt cho hành chính, văn thư, thư ký, trợ lý giám đốc, quản lý văn phòng: soạn công văn, quyết định, thông báo, rà thể thức văn bản, sổ công văn đến đi và cảnh báo quá hạn, lưu trữ hồ sơ, lịch lãnh đạo, email, công tác, họp và biên bản, so sánh báo giá, tài sản, sự kiện, lễ tân, sự cố, báo cáo."
+    },
+    {
+      "name": "nghe-hoc-thuat",
+      "source": "./hoc-thuat",
+      "description": "Bộ 19 skill tiếng Việt cho sinh viên, học viên cao học, nghiên cứu sinh, giảng viên: chọn đề tài, tổng quan tài liệu, đề cương, bảng hỏi, thống kê và Cronbach alpha, viết phương pháp và kết quả, danh mục tài liệu, chọn tạp chí, trả lời phản biện, bảo vệ, hướng dẫn sinh viên, giữ liêm chính học thuật."
+    },
+    {
+      "name": "nghe-ke-toan",
+      "source": "./ke-toan",
+      "description": "Bộ 20 skill tiếng Việt cho kế toán - thuế doanh nghiệp nhỏ và hộ kinh doanh: hồ sơ đơn vị, đối chiếu ngân hàng (kèm script Python), công nợ, soát hóa đơn đầu vào, gợi ý hạch toán, chuẩn bị tờ khai, lịch hạn nộp, giải trình thuế, lương và bảo hiểm, dòng tiền 13 tuần, thu hồi nợ, đọc báo cáo tài chính, khóa sổ, tài sản, kho, ngân sách, chi phí được trừ."
+    },
+    {
+      "name": "nghe-marketing",
+      "source": "./marketing",
+      "description": "Bộ 20 skill tiếng Việt cho nghề Marketing - Content (in-house, agency, freelancer, chủ doanh nghiệp nhỏ, mọi ngành): hồ sơ thương hiệu, nghiên cứu khách hàng và đối thủ, lắng nghe mạng xã hội, giọng thương hiệu, kế hoạch và ngân sách, lịch nội dung, bài mạng xã hội, kịch bản video, SEO, email, quảng cáo, đọc số liệu ads, landing page, KOL/KOC, brief thiết kế, A/B test, báo cáo, soát nội dung và chống bịa số liệu."
+    },
+    {
+      "name": "nghe-nha-hang-fnb",
+      "source": "./nha-hang-fnb",
+      "description": "Bộ 18 skill tiếng Việt cho nhà hàng, quán cà phê, quán ăn, bếp trung tâm, đồ uống mang đi (chủ quán, quản lý, bếp trưởng): công thức định lượng, tính food cost và giá bán, menu, an toàn thực phẩm và dị ứng, nhập hàng, tồn kho, nhà cung cấp, SOP ca, xếp ca, đào tạo, đặt tiệc, app giao đồ ăn, review, sự cố khách, quảng bá, báo cáo doanh thu."
+    },
+    {
+      "name": "nghe-nhan-su",
+      "source": "./nhan-su",
+      "description": "Bộ 20 skill tiếng Việt cho Nhân sự - Tuyển dụng (HR doanh nghiệp, chủ cửa hàng tự tuyển người, trưởng nhóm): viết JD, đăng tin đa kênh, sàng lọc CV có trọng số, phỏng vấn STAR, thư ứng viên, onboarding 30-60-90, thử việc, KPI/OKR, đánh giá hiệu suất, khảo sát gắn kết, đào tạo, chấm công, lương thưởng, kỷ luật, thôi việc, sổ tay nội quy, thông báo nội bộ, tra cứu quy định lao động."
+    },
+    {
+      "name": "nghe-phap-ly",
+      "source": "./phap-ly",
+      "description": "Bộ 18 skill tiếng Việt cho pháp chế doanh nghiệp, văn phòng luật và chủ doanh nghiệp cần rà hợp đồng: tiếp nhận vụ việc, rà soát và soạn hợp đồng, điều khoản rủi ro, so sánh phiên bản, lịch thời hạn, kiểm tra hiệu lực văn bản, ghi nhớ tư vấn, đòi nợ, hồ sơ tranh chấp, quản trị doanh nghiệp, tuân thủ, báo cáo pháp chế."
+    },
+    {
+      "name": "nghe-san-xuat",
+      "source": "./san-xuat",
+      "description": "Bộ 20 skill tiếng Việt cho nhà máy và xưởng sản xuất (quản đốc, kỹ sư, QA/QC, kế hoạch, bảo trì, an toàn): kế hoạch sản xuất, cân bằng chuyền, báo cáo ca, OEE, Pareto lỗi, 8D, SOP, IQC, SPC, bảo trì phòng ngừa, sự cố máy, 5S/Kaizen, an toàn lao động, ma trận kỹ năng, khiếu nại khách hàng."
+    },
+    {
+      "name": "nghe-spa-y-te",
+      "source": "./spa-y-te",
+      "description": "Bộ 19 skill tiếng Việt cho spa, thẩm mỹ, phòng khám tư, cơ sở y học cổ truyền và dưỡng sinh: hồ sơ cơ sở, giới hạn chuyên môn, bảo mật dữ liệu sức khỏe, menu và liệu trình, tính giá dịch vụ có lãi, soát quảng cáo, tư vấn, phiếu tiền sử, SOP vệ sinh, chăm sóc sau liệu trình, khiếu nại, đánh giá, lịch ca, đào tạo, vật tư, báo cáo, nội dung dưỡng sinh, khuyến mãi."
+    },
+    {
+      "name": "nghe-tai-chinh-ngan-hang",
+      "source": "./tai-chinh-ngan-hang",
+      "description": "Bộ 19 skill tiếng Việt cho RM, thẩm định tín dụng và tư vấn tài chính cá nhân tại ngân hàng, công ty tài chính: tiếp nhận nhu cầu vay, hồ sơ, thẩm định thu nhập và BCTC, tài sản bảo đảm, lịch trả nợ, DTI, DSCR, tờ trình, giám sát sau vay, nhắc nợ, tư vấn, chăm sóc khách, khiếu nại, báo cáo, tuân thủ và phòng chống rửa tiền."
+    },
+    {
+      "name": "nghe-xay-dung",
+      "source": "./xay-dung",
+      "description": "Bộ 19 skill tiếng Việt cho kỹ sư công trường, chỉ huy trưởng, QS, giám sát, nhà thầu nhỏ và chủ nhà tự xây: an toàn công trường, ranh giới trách nhiệm kỹ sư, tổng hợp khối lượng, dự toán báo giá, vật tư, tiến độ, giá trị thực hiện, nhật ký, giám sát chất lượng, nghiệm thu, hợp đồng, phát sinh, thanh toán, xử lý sự cố, báo cáo tuần."
+    },
+    {
+      "name": "nghe-xuat-nhap-khau",
+      "source": "./xuat-nhap-khau",
+      "description": "Bộ 19 skill tiếng Việt cho nhân viên xuất nhập khẩu, chứng từ, khai báo hải quan, logistics, forwarder và chủ doanh nghiệp nhập hàng: tra mã HS có căn cứ, xuất xứ và C/O, giấy phép, landed cost, Incoterms, hợp đồng, thanh toán quốc tế, soát chứng từ, booking, theo dõi lô hàng, email đối tác, xử lý sự cố, thẩm định NCC, báo cáo, lưu trữ hồ sơ."
+    }
+  ]
+}

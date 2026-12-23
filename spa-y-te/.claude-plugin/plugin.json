@@ -1,0 +1,9 @@
+{
+  "name": "nghe-spa-y-te",
+  "version": "1.0.0",
+  "description": "Bộ 19 skill tiếng Việt cho spa, thẩm mỹ, phòng khám tư, cơ sở y học cổ truyền và dưỡng sinh: hồ sơ cơ sở, giới hạn chuyên môn, bảo mật dữ liệu sức khỏe, menu và liệu trình, tính giá dịch vụ có lãi, soát quảng cáo, tư vấn, phiếu tiền sử, SOP vệ sinh, chăm sóc sau liệu trình, khiếu nại, đánh giá, lịch ca, đào tạo, vật tư, báo cáo, nội dung dưỡng sinh, khuyến mãi.",
+  "author": {
+    "name": "Phương Builder"
+  },
+  "license": "MIT"
+}

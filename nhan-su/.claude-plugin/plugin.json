@@ -1,0 +1,9 @@
+{
+  "name": "nghe-nhan-su",
+  "version": "1.0.0",
+  "description": "Bộ 20 skill tiếng Việt cho Nhân sự - Tuyển dụng (HR doanh nghiệp, chủ cửa hàng tự tuyển người, trưởng nhóm): viết JD, đăng tin đa kênh, sàng lọc CV có trọng số, phỏng vấn STAR, thư ứng viên, onboarding 30-60-90, thử việc, KPI/OKR, đánh giá hiệu suất, khảo sát gắn kết, đào tạo, chấm công, lương thưởng, kỷ luật, thôi việc, sổ tay nội quy, thông báo nội bộ, tra cứu quy định lao động.",
+  "author": {
+    "name": "Phương Builder"
+  },
+  "license": "MIT"
+}

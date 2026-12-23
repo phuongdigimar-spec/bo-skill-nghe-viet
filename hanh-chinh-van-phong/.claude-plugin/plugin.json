@@ -1,0 +1,9 @@
+{
+  "name": "nghe-hanh-chinh-van-phong",
+  "version": "1.0.0",
+  "description": "Bộ 19 skill tiếng Việt cho hành chính, văn thư, thư ký, trợ lý giám đốc, quản lý văn phòng: soạn công văn, quyết định, thông báo, rà thể thức văn bản, sổ công văn đến đi và cảnh báo quá hạn, lưu trữ hồ sơ, lịch lãnh đạo, email, công tác, họp và biên bản, so sánh báo giá, tài sản, sự kiện, lễ tân, sự cố, báo cáo.",
+  "author": {
+    "name": "Phương Builder"
+  },
+  "license": "MIT"
+}

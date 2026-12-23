@@ -1,0 +1,9 @@
+{
+  "name": "nghe-bao-hiem",
+  "version": "1.0.0",
+  "description": "Bộ 18 skill tiếng Việt cho tư vấn viên, đại lý bảo hiểm nhân thọ và phi nhân thọ, trưởng nhóm kinh doanh, hỗ trợ bồi thường: phân tích nhu cầu bảo vệ, giải thích điều khoản loại trừ, so sánh phương án, đề xuất, kê khai sức khỏe, khai thác phi nhân thọ, bồi thường, khiếu nại, chăm sóc hợp đồng, nội dung, huấn luyện, báo cáo nhóm, tuân thủ tư vấn.",
+  "author": {
+    "name": "Phương Builder"
+  },
+  "license": "MIT"
+}

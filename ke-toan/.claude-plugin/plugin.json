@@ -1,0 +1,9 @@
+{
+  "name": "nghe-ke-toan",
+  "version": "1.0.0",
+  "description": "Bộ 20 skill tiếng Việt cho kế toán - thuế doanh nghiệp nhỏ và hộ kinh doanh: hồ sơ đơn vị, đối chiếu ngân hàng (kèm script Python), công nợ, soát hóa đơn đầu vào, gợi ý hạch toán, chuẩn bị tờ khai, lịch hạn nộp, giải trình thuế, lương và bảo hiểm, dòng tiền 13 tuần, thu hồi nợ, đọc báo cáo tài chính, khóa sổ, tài sản, kho, ngân sách, chi phí được trừ.",
+  "author": {
+    "name": "Phương Builder"
+  },
+  "license": "MIT"
+}

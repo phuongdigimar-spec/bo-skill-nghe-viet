@@ -1,0 +1,9 @@
+{
+  "name": "nghe-bao-chi-truyen-thong",
+  "version": "1.0.0",
+  "description": "Bộ 20 skill tiếng Việt cho phóng viên, biên tập viên, người làm PR và truyền thông doanh nghiệp: kiểm chứng thông tin, đạo đức nghề báo, bảo vệ nguồn tin, lên đề tài, phỏng vấn, viết và biên tập tin bài, đính chính, thông cáo báo chí, quan hệ báo chí, press kit, chuẩn bị phát ngôn, họp báo, truyền thông nội bộ, xử lý khủng hoảng, kế hoạch truyền thông, theo dõi điểm báo và báo cáo hiệu quả.",
+  "author": {
+    "name": "Phương Builder"
+  },
+  "license": "MIT"
+}

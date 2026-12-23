@@ -1,0 +1,9 @@
+{
+  "name": "nghe-xuat-nhap-khau",
+  "version": "1.0.0",
+  "description": "Bộ 19 skill tiếng Việt cho nhân viên xuất nhập khẩu, chứng từ, khai báo hải quan, logistics, forwarder và chủ doanh nghiệp nhập hàng: tra mã HS có căn cứ, xuất xứ và C/O, giấy phép, landed cost, Incoterms, hợp đồng, thanh toán quốc tế, soát chứng từ, booking, theo dõi lô hàng, email đối tác, xử lý sự cố, thẩm định NCC, báo cáo, lưu trữ hồ sơ.",
+  "author": {
+    "name": "Phương Builder"
+  },
+  "license": "MIT"
+}

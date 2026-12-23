@@ -1,0 +1,9 @@
+{
+  "name": "nghe-cong-nghe-thong-tin",
+  "version": "1.0.0",
+  "description": "Bộ 19 skill tiếng Việt cho BA, PM, dev, tester, DevOps, IT helpdesk ở công ty phần mềm, outsourcing và phòng IT doanh nghiệp: lấy yêu cầu, user story, đặc tả, báo giá, ước lượng sprint, báo cáo tiến độ, quản lý thay đổi, review code, bảo mật mã nguồn, tài liệu, kiểm thử, báo lỗi, quét log, xử lý sự cố, triển khai, helpdesk.",
+  "author": {
+    "name": "Phương Builder"
+  },
+  "license": "MIT"
+}

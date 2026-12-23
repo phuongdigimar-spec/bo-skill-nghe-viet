@@ -1,0 +1,9 @@
+{
+  "name": "nghe-nha-hang-fnb",
+  "version": "1.0.0",
+  "description": "Bộ 18 skill tiếng Việt cho nhà hàng, quán cà phê, quán ăn, bếp trung tâm, đồ uống mang đi (chủ quán, quản lý, bếp trưởng): công thức định lượng, tính food cost và giá bán, menu, an toàn thực phẩm và dị ứng, nhập hàng, tồn kho, nhà cung cấp, SOP ca, xếp ca, đào tạo, đặt tiệc, app giao đồ ăn, review, sự cố khách, quảng bá, báo cáo doanh thu.",
+  "author": {
+    "name": "Phương Builder"
+  },
+  "license": "MIT"
+}

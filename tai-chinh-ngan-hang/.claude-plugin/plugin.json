@@ -1,0 +1,9 @@
+{
+  "name": "nghe-tai-chinh-ngan-hang",
+  "version": "1.0.0",
+  "description": "Bộ 19 skill tiếng Việt cho RM, thẩm định tín dụng và tư vấn tài chính cá nhân tại ngân hàng, công ty tài chính: tiếp nhận nhu cầu vay, hồ sơ, thẩm định thu nhập và BCTC, tài sản bảo đảm, lịch trả nợ, DTI, DSCR, tờ trình, giám sát sau vay, nhắc nợ, tư vấn, chăm sóc khách, khiếu nại, báo cáo, tuân thủ và phòng chống rửa tiền.",
+  "author": {
+    "name": "Phương Builder"
+  },
+  "license": "MIT"
+}

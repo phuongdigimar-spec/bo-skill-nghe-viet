@@ -1,0 +1,9 @@
+{
+  "name": "nghe-xay-dung",
+  "version": "1.0.0",
+  "description": "Bộ 19 skill tiếng Việt cho kỹ sư công trường, chỉ huy trưởng, QS, giám sát, nhà thầu nhỏ và chủ nhà tự xây: an toàn công trường, ranh giới trách nhiệm kỹ sư, tổng hợp khối lượng, dự toán báo giá, vật tư, tiến độ, giá trị thực hiện, nhật ký, giám sát chất lượng, nghiệm thu, hợp đồng, phát sinh, thanh toán, xử lý sự cố, báo cáo tuần.",
+  "author": {
+    "name": "Phương Builder"
+  },
+  "license": "MIT"
+}
